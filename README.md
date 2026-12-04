@@ -30,7 +30,7 @@ The **Bookstore Management System** is a menu-driven Python application designed
 
 It helps store owners manage books, maintain stock quantities, record sales transactions, and analyze sales performance using graphical visualizations.
 
-The project uses **Pandas** for data handling, **NumPy** for calculations, **Matplotlib** for plotting, and **Seaborn** for chart styling.
+The project uses **Pandas** for data handling, **NumPy** for calculations, **Matplotlib** for plotting, and **Seaborn** for chart styling..
 
 ### 🎯 Project Goals
 
